@@ -1,0 +1,148 @@
+:root {
+	--bg: #f2f6f5;
+	--card: #ffffff;
+	--primary: #0c6b58;
+	--primary-dark: #0a5849;
+	--text: #1f2a2a;
+	--error: #b42318;
+	--border: #d6e2df;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	color: var(--text);
+}
+
+.container {
+	width: min(800px, 92vw);
+	margin: 2rem auto;
+}
+
+.hint {
+	max-width: 72ch;
+	line-height: 1.5;
+	opacity: 0.9;
+}
+
+.actions {
+	display: flex;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+	margin: 1rem 0 0.5rem;
+}
+
+h1 {
+	margin-bottom: 0.5rem;
+}
+
+.card {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	padding: 1rem;
+	margin-top: 1rem;
+}
+
+label {
+	display: block;
+	margin-bottom: 0.5rem;
+	font-weight: 600;
+}
+
+textarea {
+	width: 100%;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 0.75rem;
+	resize: vertical;
+	font-size: 1rem;
+	margin-bottom: 1rem;
+}
+
+select {
+	width: 100%;
+	border: 1px solid rgba(12, 107, 88, 0.18);
+	border-radius: 10px;
+	padding: 0.8rem 2.4rem 0.8rem 0.85rem;
+	font-size: 1rem;
+	background-color: #fdfefe;
+	cursor: pointer;
+	margin-bottom: 1rem;
+}
+
+select:hover {
+	border-color: rgba(12, 107, 88, 0.35);
+	transform: translateY(-1px);
+}
+
+select:focus {
+	outline: none;
+	border-color: rgba(12, 107, 88, 0.55);
+	background-color: #ffffff;
+}
+
+select:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+select option {
+	color: var(--text);
+}
+
+select option[disabled] {
+	color: var(--muted);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 0.8rem;
+	margin-bottom: 1rem;
+}
+
+input {
+	width: 100%;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 0.6rem;
+	margin-top: 0.35rem;
+}
+
+button {
+	background: var(--primary);
+	color: #fff;
+	border: 0;
+	border-radius: 8px;
+	padding: 0.7rem 1.1rem;
+	cursor: pointer;
+	font-weight: 700;
+}
+
+button:hover {
+	background: var(--primary-dark);
+}
+
+button.secondary {
+	background: #e5eeec;
+	color: var(--text);
+}
+
+button.secondary:hover {
+	background: #d7e5e1;
+}
+
+.error {
+	color: var(--error);
+	font-weight: 600;
+	margin-top: 1rem;
+}
+
+.hidden {
+	display: none;
+}
